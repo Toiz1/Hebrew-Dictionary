@@ -1,7 +1,7 @@
 // Keeps the whole app on the phone, so it opens without internet. Your progress isn't here, see device.js.
 // tools/make-phone.js fills in the two lines below. A new version is downloaded in the background
 // and used the next time the app is opened, never in the middle of a session.
-const VERSION = 'hebrew-e0022905c5b5';
+const VERSION = 'hebrew-ea0deb9c1d90';
 const FILES = ["./","content/binyanim.json","content/dictionary.json","content/early.json","content/first.json","content/frequency.json","content/grammar.json","content/joined.json","content/roots.json","content/topics.json","content/version.json","content/words.json","device.js","fonts/Fredoka-LICENSE.txt","fonts/Rubik-LICENSE.txt","fonts/fredoka-hebrew-wght-normal.woff2","fonts/fredoka-latin-ext-wght-normal.woff2","fonts/fredoka-latin-wght-normal.woff2","fonts/rubik-hebrew-wght-normal.woff2","icon-180.png","icon-192.png","icon-512.png","img/sound.svg","index.html","js/main.js","manifest.webmanifest","styles.css","vendor/ts-fsrs-LICENSE.txt"];
 
 self.addEventListener('install', (event) => {
