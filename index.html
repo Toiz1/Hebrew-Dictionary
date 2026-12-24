@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; script-src 'self'; object-src 'none'; base-uri 'none'">
+  <title>Hebrew App</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icon-180.png">
+  <link rel="icon" href="icon-192.png">
+  <meta name="theme-color" content="#f6f4f8">
+  <meta name="robots" content="noindex">
+  <script type="module" src="device.js"></script>
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <nav class="tabs" aria-label="Main">
+    <button type="button" data-screen="today">Today</button>
+    <button type="button" data-screen="words">Words</button>
+    <button type="button" data-screen="insights">Insights</button>
+    <button type="button" data-screen="data">Your data</button>
+  </nav>
+  <main id="screen"><p class="notice">Loading your words…</p></main>
+</body>
+</html>

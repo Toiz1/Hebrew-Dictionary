@@ -1,0 +1,270 @@
+{
+ "about": "Each topic opens at the first level where learners know at least 15 of its words. \"known\" = how many of its words are known by the end of levels 1-5. Made by relevel.py; do not edit.",
+ "min_words": 15,
+ "topics": [
+  {
+   "name": "conversation",
+   "opens": 1,
+   "known": [
+    17,
+    61,
+    142,
+    197,
+    249
+   ]
+  },
+  {
+   "name": "cooking",
+   "opens": 1,
+   "known": [
+    15,
+    46,
+    73,
+    92,
+    92
+   ]
+  },
+  {
+   "name": "eating out",
+   "opens": 1,
+   "known": [
+    29,
+    78,
+    107,
+    117,
+    117
+   ]
+  },
+  {
+   "name": "family & kids",
+   "opens": 1,
+   "known": [
+    24,
+    43,
+    68,
+    86,
+    86
+   ]
+  },
+  {
+   "name": "getting around",
+   "opens": 1,
+   "known": [
+    25,
+    66,
+    124,
+    143,
+    143
+   ]
+  },
+  {
+   "name": "health",
+   "opens": 1,
+   "known": [
+    16,
+    50,
+    107,
+    139,
+    139
+   ]
+  },
+  {
+   "name": "home",
+   "opens": 1,
+   "known": [
+    26,
+    87,
+    139,
+    176,
+    176
+   ]
+  },
+  {
+   "name": "shopping",
+   "opens": 1,
+   "known": [
+    28,
+    89,
+    120,
+    141,
+    141
+   ]
+  },
+  {
+   "name": "studies",
+   "opens": 1,
+   "known": [
+    20,
+    43,
+    77,
+    124,
+    125
+   ]
+  },
+  {
+   "name": "feelings",
+   "opens": 2,
+   "known": [
+    6,
+    25,
+    102,
+    161,
+    167
+   ]
+  },
+  {
+   "name": "jewish life",
+   "opens": 2,
+   "known": [
+    4,
+    17,
+    48,
+    75,
+    75
+   ]
+  },
+  {
+   "name": "leisure & sports",
+   "opens": 2,
+   "known": [
+    7,
+    48,
+    104,
+    187,
+    187
+   ]
+  },
+  {
+   "name": "money & bank",
+   "opens": 2,
+   "known": [
+    10,
+    31,
+    54,
+    75,
+    75
+   ]
+  },
+  {
+   "name": "offices & paperwork",
+   "opens": 2,
+   "known": [
+    6,
+    31,
+    69,
+    99,
+    103
+   ]
+  },
+  {
+   "name": "personal care",
+   "opens": 2,
+   "known": [
+    2,
+    16,
+    29,
+    35,
+    35
+   ]
+  },
+  {
+   "name": "phone & tech",
+   "opens": 2,
+   "known": [
+    6,
+    24,
+    59,
+    81,
+    82
+   ]
+  },
+  {
+   "name": "relationships & friends",
+   "opens": 2,
+   "known": [
+    11,
+    33,
+    77,
+    107,
+    108
+   ]
+  },
+  {
+   "name": "renting & moving",
+   "opens": 2,
+   "known": [
+    6,
+    26,
+    55,
+    60,
+    60
+   ]
+  },
+  {
+   "name": "travel",
+   "opens": 2,
+   "known": [
+    5,
+    25,
+    45,
+    73,
+    73
+   ]
+  },
+  {
+   "name": "weather",
+   "opens": 2,
+   "known": [
+    8,
+    23,
+    40,
+    46,
+    46
+   ]
+  },
+  {
+   "name": "work",
+   "opens": 2,
+   "known": [
+    5,
+    23,
+    79,
+    142,
+    147
+   ]
+  },
+  {
+   "name": "army",
+   "opens": 3,
+   "known": [
+    2,
+    7,
+    17,
+    56,
+    56
+   ]
+  },
+  {
+   "name": "emergencies & safety",
+   "opens": 3,
+   "known": [
+    3,
+    14,
+    37,
+    66,
+    66
+   ]
+  },
+  {
+   "name": "news & society",
+   "opens": 4,
+   "known": [
+    0,
+    0,
+    3,
+    95,
+    109
+   ]
+  }
+ ]
+}
