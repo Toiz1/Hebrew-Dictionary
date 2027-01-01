@@ -10,5 +10,7 @@ The Hebrew was checked against dictionaries, but not all of it, and not by a nat
 
 - **Dictionary:** [Wiktionary](https://en.wiktionary.org), by its writers, under [CC BY-SA](https://creativecommons.org/licenses/by-sa/4.0/). The English one was collected by [kaikki.org](https://kaikki.org), the Hebrew one by [ArnonEilat](https://github.com/ArnonEilat/HebrewWiktionaryToJson). Changed and shortened. `content/dictionary.json` keeps that licence.
 - **How common a word is:** [FrequencyWords](https://github.com/hermitdave/FrequencyWords) (CC BY-SA) and [wordfreq](https://github.com/rspeer/wordfreq).
+- **Reading a picture:** [Tesseract](https://github.com/naptha/tesseract.js-core) and its [data](https://github.com/naptha/tessdata) (Apache 2.0, see `vendor/tesseract/`).
+- **Reading a PDF:** [PDF.js](https://github.com/mozilla/pdf.js) (Apache 2.0, see `vendor/`).
 - **When a card comes back:** [ts-fsrs](https://github.com/open-spaced-repetition/ts-fsrs) (MIT, see `vendor/`).
 - **Letters:** Rubik and Fredoka (SIL Open Font License, see `fonts/`).

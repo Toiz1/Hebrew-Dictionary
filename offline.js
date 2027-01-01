@@ -1,7 +1,7 @@
 // Keeps the whole app on the phone, so it opens without internet. Your progress isn't here, see device.js.
 // tools/make-phone.js fills in the two lines below. A new version is downloaded in the background,
 // and device.js says when to start using it: never in the middle of a session.
-const VERSION = 'hebrew-ccc7d9f70a78';
+const VERSION = 'hebrew-cc05545e789a';
 const FILES = ["./","content/binyanim.json","content/dictionary.json","content/early.json","content/first.json","content/frequency.json","content/grammar.json","content/joined.json","content/merged.json","content/roots.json","content/topics.json","content/version.json","content/words.json","device.js","fonts/Fredoka-LICENSE.txt","fonts/Rubik-LICENSE.txt","fonts/fredoka-hebrew-wght-normal.woff2","fonts/fredoka-latin-ext-wght-normal.woff2","fonts/fredoka-latin-wght-normal.woff2","fonts/rubik-hebrew-wght-normal.woff2","icon-180.png","icon-192.png","icon-512.png","img/clear.svg","img/sound.svg","index.html","js/main.js","manifest.webmanifest","styles.css","vendor/ts-fsrs-LICENSE.txt"];
 
 self.addEventListener('install', (event) => {
@@ -28,5 +28,14 @@ self.addEventListener('activate', (event) => {
 
 self.addEventListener('fetch', (event) => {
   if (event.request.method !== 'GET' || !event.request.url.startsWith(self.registration.scope)) return;
-  event.respondWith(caches.open(VERSION).then((cache) => cache.match(event.request, { ignoreSearch: true })).then((saved) => saved ?? fetch(event.request)));
+  const answer = async () => {
+    const cache = await caches.open(VERSION);
+    const saved = await cache.match(event.request, { ignoreSearch: true });
+    if (saved) return saved;
+    const response = await fetch(event.request);
+    // What reads PDFs and pictures is only downloaded when you need it. After that it works without internet too.
+    if (response.ok && event.request.url.includes('/vendor/')) event.waitUntil(cache.put(event.request, response.clone()).catch(() => {}));
+    return response;
+  };
+  event.respondWith(answer());
 });
